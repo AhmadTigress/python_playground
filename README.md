@@ -108,6 +108,6 @@ This is a personal learning repository, but the structure and examples can serve
 ## License
 This project is licensed under the MIT License. See the LICENSE file for details.
 
-## A
+## Acknowledgments
 *Python Crash Course, 3rd Edition A Hands-On, Project-Based Introduction to Programming by Eric Matthes*
 *Jenny's Lecture (YouTube)*
