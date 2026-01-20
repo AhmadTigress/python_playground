@@ -1,0 +1,3 @@
+Hello, my name is Ahmad Rufai.
+Today, i am creating a file or overwriting a file.
+A new line has just been added.
